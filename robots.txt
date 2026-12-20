@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://webahmett.github.io/hac-salih-genclik-merkezi-ve-dev-evi/sitemap.xml
